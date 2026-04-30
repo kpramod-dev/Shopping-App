@@ -11,7 +11,7 @@ namespace rsShop.MessageBus
     public class MessageBus : IMessageBus
     {
 
-        private string connectionString = "Endpoint=sb://rsShopweb.servicebus.windows.net/;SharedAccessKeyName=RootManageSharedAccessKey;SharedAccessKey=";
+        private string connectionString = "Endpoint=sb://rsShopweb.servicebus.windows.net/;SharedAccessKeyName=RootManageSharedAccessKey;SharedAccessKey=your_key";
 
         public async Task PublishMessage(object message, string topic_queue_Name)
         {
