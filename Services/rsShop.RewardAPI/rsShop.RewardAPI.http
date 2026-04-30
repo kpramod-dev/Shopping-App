@@ -1,0 +1,6 @@
+@rsShop.RewardAPI_HostAddress = http://localhost:5248
+
+GET {{rsShop.RewardAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

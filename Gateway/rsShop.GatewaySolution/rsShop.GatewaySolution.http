@@ -1,0 +1,6 @@
+@rsShop.GatewaySolution_HostAddress = http://localhost:5148
+
+GET {{rsShop.GatewaySolution_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
